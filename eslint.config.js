@@ -5,7 +5,17 @@ import tseslint from 'typescript-eslint';
 
 export default tseslint.config(
   {
-    ignores: ['dist/**', 'node_modules/**', '.netlify/**'],
+    ignores: [
+      'dist/**',
+      'node_modules/**',
+      '.netlify/**',
+      // Local working files — not part of the site
+      'assets/**',
+      'output/**',
+      'outputs/**',
+      'tmp/**',
+      'recovered-agreements-*/**',
+    ],
   },
   js.configs.recommended,
   ...tseslint.configs.recommended,

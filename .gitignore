@@ -35,3 +35,11 @@ Thumbs.db
 
 # Local Netlify folder
 .netlify
+
+# Local working files (flyers, exports, drafts) — not part of the site
+/*.pdf
+/assets/
+/output/
+/outputs/
+/tmp/
+/recovered-agreements-*/
