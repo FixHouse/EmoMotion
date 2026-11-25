@@ -160,8 +160,8 @@ export const FinalCTA: React.FC<{
       planTrialName: '150 Kč',
       planSingleName: t('price350' as any),
       plan4Name: t('price1200' as any),
-      plan8Name: t('price2000' as any),
-      plan30Name: t('price6000' as any),
+      plan8Name: t('price2200' as any),
+      plan30Name: t('price6600' as any),
     };
     const planPriceText = planPriceMap[selectedPlan] || '';
     const planNameText = t(selectedPlan as any);

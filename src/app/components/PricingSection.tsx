@@ -52,7 +52,7 @@ const plans: PlanConfig[] = [
   {
     nameKey: 'plan8Name',
     subtitleKey: 'plan8Subtitle',
-    priceKey: 'price2000',
+    priceKey: 'price2200',
     priceDisplay: '',
     emoji: '💗',
     accentColor: '#7C3AED',
@@ -67,7 +67,7 @@ const plans: PlanConfig[] = [
   {
     nameKey: 'plan30Name',
     subtitleKey: 'plan30Subtitle',
-    priceKey: 'price6000',
+    priceKey: 'price6600',
     priceDisplay: '',
     emoji: '🦋',
     accentColor: '#8b5cf6',
