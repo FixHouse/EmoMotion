@@ -76,8 +76,9 @@ export const HeroSection: React.FC<{ onCTAClick: (request?: CTARequest) => void 
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3 }}
               >
-                <span className="bg-gradient-to-r from-[#7C3AED] to-[#5B21B6] bg-clip-text text-transparent block mb-2">
-                  EmoMotion
+                {/* The brand name is one long word: scale it with the screen width on phones so it never overflows */}
+                <span className="bg-gradient-to-r from-[#7C3AED] to-[#5B21B6] bg-clip-text text-transparent block mb-2 text-[length:clamp(1.6rem,8.4vw,2.25rem)] sm:text-[length:inherit]">
+                  AUTENTITADance
                 </span>
                 <span className="text-gray-900 block text-3xl sm:text-4xl lg:text-5xl xl:text-6xl">
                   {t('heroTitle')}

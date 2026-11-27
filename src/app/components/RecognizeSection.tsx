@@ -300,7 +300,7 @@ export const RecognizeSection: React.FC = () => {
                         >
                           <Icon className="w-4 h-4 text-white" />
                           <span className="text-xs font-bold text-white uppercase tracking-wider">
-                            EmoMotion
+                            AUTENTITADance
                           </span>
                         </motion.div>
 

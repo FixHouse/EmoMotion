@@ -63,7 +63,7 @@ export const translations = {
     recognizeSolution4: 'Jde na lekce snadno díky rituálu "zvíře dne"',
     recognizeSolution5: 'Učí se spolupráci přes taneční vazby',
     recognizeSolution6: 'Dostává podporu a chápe, že chyby jsou super',
-    recognizeForWho: 'Právě pro takové děti a takové maminky jsme vytvořili EmoMotion',
+    recognizeForWho: 'Právě pro takové děti a takové maminky jsme vytvořili AUTENTITADance',
     
     // Age Programs Section
     ageProgramsBadge: '4 unikátní programy',
@@ -98,7 +98,7 @@ export const translations = {
     // Transformation Journey Section
     journeyBadge: 'Od první lekce k superschopnosti',
     journeyTitle: 'Cesta transformace 🚀',
-    journeySubtitle: 'Jak EmoMotion ovlivňuje vývoj dítěte — krok za krokem, od prvních dnů k dlouhodobé budoucnosti',
+    journeySubtitle: 'Jak AUTENTITADance ovlivňuje vývoj dítěte — krok za krokem, od prvních dnů k dlouhodobé budoucnosti',
     journeyHint: 'Klikněte na etapu, abyste se dozvěděli více',
     journeyStage: 'Etapa',
     journeyExpanded: 'Rozbaleno',
@@ -165,7 +165,7 @@ export const translations = {
     wolfPower: 'Vlk učí týmové práci',
     turtlePower: 'Želva učí trpělivosti a rovnováze',
     
-    // Why EmoMotion
+    // Why AUTENTITADance
     whyTitle: 'Běžné kroužky — tlak, slzy a šikana. U nás — radost a skutečná superschopnost',
     problem1: 'Ostýchavost a strach z kamery',
     solution1: 'U nás si dítě zvyká na kameru hrou a natáčí svá první trendová videa',
@@ -304,7 +304,7 @@ export const translations = {
     quizDominantTrait: 'Dominantní charakteristika',
     quizAdditionalTrait: 'Doplňková charakteristika',
     quizTalentsLabel: 'Talenty a sklony:',
-    quizMethodHelp: '💡 Metodika EmoMotion pomůže rozvíjet tyto talenty a najít harmonii',
+    quizMethodHelp: '💡 Metodika AUTENTITADance pomůže rozvíjet tyto talenty a najít harmonii',
     quizCTA: 'Odhalit talent dítěte',
     quizRetake: 'Projít testem znovu',
     quizInsight1: 'Emoční inteligence',
@@ -376,15 +376,15 @@ export const translations = {
     
     // Quiz Results
     resultSensitive: 'Vaše dítě má citlivou duši 💗',
-    resultSensitiveDesc: 'Potřebuje čas na adaptaci, podporu a bezpečné prostředí. V EmoMotion dostane vše, co potřebuje k rozkvětu.',
+    resultSensitiveDesc: 'Potřebuje čas na adaptaci, podporu a bezpečné prostředí. V AUTENTITADance dostane vše, co potřebuje k rozkvětu.',
     resultBalanced: 'Vaše dítě je v rovnováze 🌟',
     resultBalancedDesc: 'Umí pozorovat, rozhodovat se a postupně se zapojovat. U nás rozvine ještě více sebevědomí.',
     resultConfident: 'Vaše dítě je sebevědomé 🔥',
-    resultConfidentDesc: 'Miluje pozornost a nové výzvy. V EmoMotion najde prostor pro svou energii a kreativitu.',
+    resultConfidentDesc: 'Miluje pozornost a nové výzvy. V AUTENTITADance najde prostor pro svou energii a kreativitu.',
     resultCreative: 'Vaše dítě je kreativní duše 🎨',
     resultCreativeDesc: 'Má bohatou fantazii a miluje experimentovat. U nás může tvořit bez omezení.',
     resultAnalytical: 'Vaše dítě je analytické 🧠',
-    resultAnalyticalDesc: 'Pozoruje, analyzuje a pak jedná. V EmoMotion se naučí důvěřovat svým rozhodnutím.',
+    resultAnalyticalDesc: 'Pozoruje, analyzuje a pak jedná. V AUTENTITADance se naučí důvěřovat svým rozhodnutím.',
     resultSocial: 'Vaše dítě je sociální motýl 🦋',
     resultSocialDesc: 'Miluje lidi, komunikaci a týmovou práci. U nás najde přátele a bezpečné prostředí.',
     quizRestart: 'Restartovat kvíz',
@@ -458,9 +458,9 @@ export const translations = {
     
     // Privacy Policy
     privacyTitle: 'Zásady ochrany osobních údajů',
-    privacyIntro: 'EmoMotion respektuje vaše soukromí a zavazuje se chránit vaše osobní údaje v souladu s nařízením GDPR (nařízení EU 2016/679) a zákonem č. 110/2019 Sb., o zpracování osobních údajů.',
+    privacyIntro: 'AUTENTITADance respektuje vaše soukromí a zavazuje se chránit vaše osobní údaje v souladu s nařízením GDPR (nařízení EU 2016/679) a zákonem č. 110/2019 Sb., o zpracování osobních údajů.',
     privacyController: 'Správce údajů',
-    privacyControllerText: 'EmoMotion Studio, Praha, Česká republika',
+    privacyControllerText: 'AUTENTITADance Studio, Praha, Česká republika',
     privacyDataProcessed: 'Jaké údaje zpracováváme',
     privacyDataList: 'Jméno, telefonní číslo/WhatsApp, věk dítěte, preferovaná skupina a datum lekce.',
     privacyPurpose: 'Účel zpracování',
@@ -601,7 +601,7 @@ export const translations = {
     recognizeSolution4: 'Goes to class easily thanks to the "animal of the day" ritual',
     recognizeSolution5: 'Learns cooperation through dance connections',
     recognizeSolution6: 'Gets support and understands that mistakes are cool',
-    recognizeForWho: 'For such kids and such moms we created EmoMotion',
+    recognizeForWho: 'For such kids and such moms we created AUTENTITADance',
     
     // Age Programs Section
     ageProgramsBadge: '4 unique programs',
@@ -637,7 +637,7 @@ export const translations = {
     // Transformation Journey Section
     journeyBadge: 'From first class to superpower',
     journeyTitle: 'Transformation Journey 🚀',
-    journeySubtitle: 'How EmoMotion influences your child\'s development — step by step, from the first days to long-term future',
+    journeySubtitle: 'How AUTENTITADance influences your child\'s development — step by step, from the first days to long-term future',
     journeyHint: 'Click on a stage to learn more',
     journeyStage: 'Stage',
     journeyExpanded: 'Expanded',
@@ -704,7 +704,7 @@ export const translations = {
     wolfPower: 'Wolf teaches teamwork',
     turtlePower: 'Turtle teaches patience and balance',
     
-    // Why EmoMotion
+    // Why AUTENTITADance
     whyTitle: 'Regular classes — pressure, tears and bullying. With us — joy and real superpower',
     problem1: 'Shyness and fear of the camera',
     solution1: 'With us, the child gets used to the camera through play and shoots their first trending videos',
@@ -843,7 +843,7 @@ export const translations = {
     quizDominantTrait: 'Dominant trait',
     quizAdditionalTrait: 'Additional trait',
     quizTalentsLabel: 'Talents and inclinations:',
-    quizMethodHelp: '💡 EmoMotion method helps develop these talents and find harmony',
+    quizMethodHelp: '💡 AUTENTITADance method helps develop these talents and find harmony',
     quizCTA: 'Reveal your child\'s talent',
     quizRetake: 'Retake the test',
     quizInsight1: 'Emotional intelligence',
@@ -915,15 +915,15 @@ export const translations = {
     
     // Quiz Results
     resultSensitive: 'Your child has a sensitive soul 💗',
-    resultSensitiveDesc: 'Needs time to adapt, support, and a safe environment. EmoMotion will provide everything your child needs to bloom.',
+    resultSensitiveDesc: 'Needs time to adapt, support, and a safe environment. AUTENTITADance will provide everything your child needs to bloom.',
     resultBalanced: 'Your child is balanced 🌟',
     resultBalancedDesc: 'Knows how to observe, make decisions, and gradually get involved. With us, they will develop even more self-awareness.',
     resultConfident: 'Your child is confident 🔥',
-    resultConfidentDesc: 'Loves attention and new challenges. EmoMotion will find a space for their energy and creativity.',
+    resultConfidentDesc: 'Loves attention and new challenges. AUTENTITADance will find a space for their energy and creativity.',
     resultCreative: 'Your child is a creative soul 🎨',
     resultCreativeDesc: 'Has a rich imagination and loves to experiment. With us, they can create without limits.',
     resultAnalytical: 'Your child is analytical 🧠',
-    resultAnalyticalDesc: 'Observes, analyzes, and then acts. In EmoMotion, they will learn to trust their decisions.',
+    resultAnalyticalDesc: 'Observes, analyzes, and then acts. In AUTENTITADance, they will learn to trust their decisions.',
     resultSocial: 'Your child is a social butterfly 🦋',
     resultSocialDesc: 'Loves people, communication, and teamwork. With us, they will find friends and a safe environment.',
     quizRestart: 'Restart quiz',
@@ -997,9 +997,9 @@ export const translations = {
     
     // Privacy Policy
     privacyTitle: 'Privacy Policy',
-    privacyIntro: 'EmoMotion respects your privacy and is committed to protecting your personal data in accordance with GDPR (EU Regulation 2016/679) and Act No. 110/2019 Coll., on the processing of personal data.',
+    privacyIntro: 'AUTENTITADance respects your privacy and is committed to protecting your personal data in accordance with GDPR (EU Regulation 2016/679) and Act No. 110/2019 Coll., on the processing of personal data.',
     privacyController: 'Data Controller',
-    privacyControllerText: 'EmoMotion Studio, Prague, Czech Republic',
+    privacyControllerText: 'AUTENTITADance Studio, Prague, Czech Republic',
     privacyDataProcessed: 'What data we process',
     privacyDataList: 'Name, phone number/WhatsApp, child\'s age, preferred group and class date.',
     privacyPurpose: 'Purpose of processing',
@@ -1140,7 +1140,7 @@ export const translations = {
     recognizeSolution4: 'Легко йде на заняття завдяки ритуалу "тварина дня"',
     recognizeSolution5: 'Навчається співпраці через танцювальні зв\'язки',
     recognizeSolution6: 'Отримує підтримку і розуміє що помилки - це круто',
-    recognizeForWho: 'Саме для таких дітей і таких мам ми створили EmoMotion',
+    recognizeForWho: 'Саме для таких дітей і таких мам ми створили AUTENTITADance',
     
     // Age Programs Section
     ageProgramsBadge: '4 унікальні програми',
@@ -1175,7 +1175,7 @@ export const translations = {
     // Transformation Journey Section
     journeyBadge: 'Від першого заняття до суперсили',
     journeyTitle: 'Шлях трансформації 🚀',
-    journeySubtitle: 'Як EmoMotion впливає на розвиток дитини — покроково, від перших днів до довгострокового майбутнього',
+    journeySubtitle: 'Як AUTENTITADance впливає на розвиток дитини — покроково, від перших днів до довгострокового майбутнього',
     journeyHint: 'Натисни на етап, щоб дізнатися більше',
     journeyStage: 'Етап',
     journeyExpanded: 'Розгорнуто',
@@ -1242,7 +1242,7 @@ export const translations = {
     wolfPower: 'Вовк навчає роботі в команді',
     turtlePower: 'Черепаха вчить терпінню та балансу',
     
-    // Why EmoMotion
+    // Why AUTENTITADance
     whyTitle: 'Звичайні гуртки — тиск, сльози та булінг. У нас — радість і справжня суперсила',
     problem1: 'Сором\'язливість і страх камери',
     solution1: 'У нас дитина звикає до камери граючись і знімає свої перші трендові відео',
@@ -1381,7 +1381,7 @@ export const translations = {
     quizDominantTrait: 'Домінуюча характеристика',
     quizAdditionalTrait: 'Додаткова характеристика',
     quizTalentsLabel: 'Таланти та схильності:',
-    quizMethodHelp: '💡 Методика EmoMotion допоможе розвинути ці таланти та знайти гармонію',
+    quizMethodHelp: '💡 Методика AUTENTITADance допоможе розвинути ці таланти та знайти гармонію',
     quizCTA: 'Розкрити талант дитини',
     quizRetake: 'Пройти тест ще раз',
     quizInsight1: 'Емоційний інтелект',
@@ -1453,15 +1453,15 @@ export const translations = {
     
     // Quiz Results
     resultSensitive: 'Ваша дитина має чутливу душу 💗',
-    resultSensitiveDesc: 'Потрібний час на адаптацію, підтримку та безпечне середовище. У EmoMotion вона отримає все, що потрібно для розквіту.',
+    resultSensitiveDesc: 'Потрібний час на адаптацію, підтримку та безпечне середовище. У AUTENTITADance вона отримає все, що потрібно для розквіту.',
     resultBalanced: 'Ваша дитина є в балансі 🌟',
     resultBalancedDesc: 'Знає, як спостерігати, приймати рішення та поступово вступати. У нас вона розвиватиме ще більше самосвідомості.',
     resultConfident: 'Ваша дитина є впевненою 🔥',
-    resultConfidentDesc: 'Любити увагу та нові виклики. У EmoMotion вона знайде простір для своєї енергії та креативності.',
+    resultConfidentDesc: 'Любити увагу та нові виклики. У AUTENTITADance вона знайде простір для своєї енергії та креативності.',
     resultCreative: 'Ваша дитина є творчою душою 🎨',
     resultCreativeDesc: 'Має багату фантазію та любить експериментувати. У нас вона може створювати без обмежень.',
     resultAnalytical: 'Ваша дитина є аналітичною 🧠',
-    resultAnalyticalDesc: 'Спостерігає, аналізує та потім діє. У EmoMotion вона навчиться довіряти своїм рішенням.',
+    resultAnalyticalDesc: 'Спостерігає, аналізує та потім діє. У AUTENTITADance вона навчиться довіряти своїм рішенням.',
     resultSocial: 'Ваша дитина є соціальним метеликом 🦋',
     resultSocialDesc: 'Любити людей, комунікацію та командну роботу. У нас вона знайде друзів та безпечне середовище.',
     quizRestart: 'Перезапустити тест',
@@ -1535,9 +1535,9 @@ export const translations = {
     
     // Privacy Policy
     privacyTitle: 'Політика конфіденційності',
-    privacyIntro: 'EmoMotion поважає вашу конфіденційність і зобов\'язується захищати ваші особисті дані відповідно до GDPR (Регламент ЄС 2016/679) та Закону № 110/2019 Зб., про обробку персональних даних.',
+    privacyIntro: 'AUTENTITADance поважає вашу конфіденційність і зобов\'язується захищати ваші особисті дані відповідно до GDPR (Регламент ЄС 2016/679) та Закону № 110/2019 Зб., про обробку персональних даних.',
     privacyController: 'Контролер даних',
-    privacyControllerText: 'EmoMotion Studio, Прага, Чеська Республіка',
+    privacyControllerText: 'AUTENTITADance Studio, Прага, Чеська Республіка',
     privacyDataProcessed: 'Які дані ми обробляємо',
     privacyDataList: 'Ім\'я, номер телефону/WhatsApp, вік дитини, обрана група та дата заняття.',
     privacyPurpose: 'Мета обробки',

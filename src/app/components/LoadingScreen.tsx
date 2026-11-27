@@ -40,14 +40,14 @@ export const LoadingScreen: React.FC = () => {
             </motion.div>
             
             <motion.h1
-              className="text-4xl md:text-6xl font-extrabold mb-4"
+              className="text-[length:clamp(1.6rem,8.4vw,2.25rem)] md:text-6xl font-extrabold mb-4"
               style={{ fontFamily: 'Poppins, sans-serif' }}
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2 }}
             >
               <span className="bg-gradient-to-r from-[#7C3AED] to-[#7C3AED] bg-clip-text text-transparent">
-                EmoMotion
+                AUTENTITADance
               </span>
             </motion.h1>
             

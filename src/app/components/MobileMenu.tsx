@@ -112,14 +112,14 @@ export const MobileMenu: React.FC = () => {
                 {/* Header */}
                 <div className="mb-8 sm:mb-12">
                   <motion.h2
-                    className="text-3xl sm:text-4xl font-extrabold mb-2"
+                    className="text-[length:clamp(1.5rem,7.5vw,1.875rem)] sm:text-4xl font-extrabold mb-2"
                     style={{ fontFamily: 'Poppins, sans-serif' }}
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.1 }}
                   >
                     <span className="bg-gradient-to-r from-[#7C3AED] to-[#5B21B6] bg-clip-text text-transparent">
-                      EmoMotion
+                      AUTENTITADance
                     </span>
                   </motion.h2>
                   <motion.p
@@ -167,7 +167,7 @@ export const MobileMenu: React.FC = () => {
                   transition={{ delay: 0.5 }}
                 >
                   <p className="text-xs sm:text-sm text-gray-500 text-center">
-                    © 2026 EmoMotion Prague
+                    © 2026 AUTENTITADance Prague
                   </p>
                 </motion.div>
               </div>
