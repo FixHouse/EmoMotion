@@ -5,11 +5,31 @@
 [functions]
   directory = "netlify/functions"
 
-# SITE SWITCHED OFF: every address answers "404 Not Found" with an empty body
-# (public/offline.html is an empty file on purpose), so nothing is shown.
-# To switch the site back on, delete this [[redirects]] block.
+# OLD DOMAIN SWITCHED OFF: emomotion.com answers "404 Not Found" with an empty
+# body (public/offline.html is an empty file on purpose), so nothing is shown
+# there. The site itself is served on autentitadance.com.
+# To send old-domain visitors to the new site instead, replace these four rules
+# with 301 redirects to "https://autentitadance.com/:splat".
 [[redirects]]
-  from = "/*"
+  from = "https://emomotion.com/*"
+  to = "/offline.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "https://www.emomotion.com/*"
+  to = "/offline.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "http://emomotion.com/*"
+  to = "/offline.html"
+  status = 404
+  force = true
+
+[[redirects]]
+  from = "http://www.emomotion.com/*"
   to = "/offline.html"
   status = 404
   force = true

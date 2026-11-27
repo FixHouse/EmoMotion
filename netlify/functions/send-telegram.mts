@@ -3,8 +3,8 @@
 // Environment variables: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID) — never in code.
 
 const ALLOWED_ORIGINS = [
-  'https://emomotion.com',
-  'https://www.emomotion.com',
+  'https://autentitadance.com',
+  'https://www.autentitadance.com',
 ];
 
 // Telegram sendMessage hard limit

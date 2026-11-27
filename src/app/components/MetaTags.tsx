@@ -2,7 +2,7 @@ import { useEffect } from 'react';
 import { useLanguage } from '../LanguageContext';
 import type { Language } from '../translations';
 
-const SITE_URL = 'https://emomotion.com/';
+const SITE_URL = 'https://autentitadance.com/';
 
 const metaByLanguage: Record<Language, {
   title: string;
