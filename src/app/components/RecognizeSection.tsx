@@ -299,8 +299,8 @@ export const RecognizeSection: React.FC = () => {
                           transition={{ delay: 0.3, duration: 0.5, type: "spring", stiffness: 200 }}
                         >
                           <Icon className="w-4 h-4 text-white" />
-                          <span className="text-xs font-bold text-white uppercase tracking-wider">
-                            AUTENTITADance
+                          <span className="text-xs font-bold text-white tracking-wider">
+                            AutentitaDance
                           </span>
                         </motion.div>
 

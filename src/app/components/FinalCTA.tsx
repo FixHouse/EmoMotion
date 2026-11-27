@@ -248,9 +248,9 @@ export const FinalCTA: React.FC<{
 ━━━━━━━━━━━━━━━━━━━━
 
 ⏰ <b>${scheduleLabel}:</b> ${slotInfo ? t(slotInfo.location.daysFullKey as any) : ''}
-📍 <b>${locationLabel}:</b> ${locationText || 'AUTENTITADance Studio, Praha'}
+📍 <b>${locationLabel}:</b> ${locationText || 'AutentitaDance Studio, Praha'}
 
-✨ AUTENTITADance Studio Prague
+✨ AutentitaDance Studio Prague
     `;
 
     const success = await sendToTelegram(message);

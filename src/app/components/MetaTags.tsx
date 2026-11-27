@@ -11,21 +11,21 @@ const metaByLanguage: Record<Language, {
   locale: string;
 }> = {
   cs: {
-    title: 'AUTENTITADance - taneční a pohybové kroužky pro děti v Praze',
+    title: 'AutentitaDance - taneční a pohybové kroužky pro děti v Praze',
     description: 'Autorské studio tance a sebevyjádření pro děti 2-8 let v Praze. Malé skupiny, bezpečný přístup a zkušební lekce za 150 Kč.',
-    keywords: 'taneční kroužek Praha, tanec pro děti Praha, pohybové kroužky pro děti, AUTENTITADance, děti tanec',
+    keywords: 'taneční kroužek Praha, tanec pro děti Praha, pohybové kroužky pro děti, AutentitaDance, děti tanec',
     locale: 'cs_CZ',
   },
   en: {
-    title: 'AUTENTITADance - dance and movement classes for children in Prague',
+    title: 'AutentitaDance - dance and movement classes for children in Prague',
     description: 'Creative dance and self-expression classes for children aged 2-8 in Prague. Small groups, a caring approach and trial lesson for 150 CZK.',
-    keywords: 'dance classes Prague, kids dance Prague, movement classes for children, AUTENTITADance Prague, children dance',
+    keywords: 'dance classes Prague, kids dance Prague, movement classes for children, AutentitaDance Prague, children dance',
     locale: 'en_US',
   },
   uk: {
-    title: 'AUTENTITADance - танці та рухові заняття для дітей у Празі',
+    title: 'AutentitaDance - танці та рухові заняття для дітей у Празі',
     description: 'Авторська студія танцю та самовираження для дітей 2-8 років у Празі. Малі групи, дбайливий підхід і пробне заняття за 150 Kč.',
-    keywords: 'танці для дітей Прага, дитячі заняття Прага, рухові заняття для дітей, AUTENTITADance, танцювальна студія Прага',
+    keywords: 'танці для дітей Прага, дитячі заняття Прага, рухові заняття для дітей, AutentitaDance, танцювальна студія Прага',
     locale: 'uk_UA',
   },
 };
@@ -68,7 +68,7 @@ export const MetaTags: React.FC = () => {
     setMeta('property', 'og:description', copy.description);
     setMeta('property', 'og:url', SITE_URL);
     setMeta('property', 'og:type', 'website');
-    setMeta('property', 'og:site_name', 'AUTENTITADance');
+    setMeta('property', 'og:site_name', 'AutentitaDance');
     setMeta('property', 'og:locale', copy.locale);
 
     setMeta('name', 'twitter:card', 'summary');

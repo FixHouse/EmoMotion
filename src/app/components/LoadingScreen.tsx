@@ -47,7 +47,7 @@ export const LoadingScreen: React.FC = () => {
               transition={{ delay: 0.2 }}
             >
               <span className="bg-gradient-to-r from-[#7C3AED] to-[#7C3AED] bg-clip-text text-transparent">
-                AUTENTITADance
+                AutentitaDance
               </span>
             </motion.h1>
             

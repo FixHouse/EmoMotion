@@ -26,7 +26,7 @@ export const Footer: React.FC = () => {
                 <Heart className="w-6 h-6 text-white fill-white" />
               </motion.div>
               <h3 className="text-2xl md:text-3xl font-extrabold text-white" style={{ fontFamily: 'Poppins, sans-serif' }}>
-                AUTENTITADance
+                AutentitaDance
               </h3>
             </div>
             
@@ -44,7 +44,7 @@ export const Footer: React.FC = () => {
             </button>
             
             <div className="text-white/80 text-xs md:text-sm">
-              © 2026 AUTENTITADance. {t('footerRights')}
+              © 2026 AutentitaDance. {t('footerRights')}
             </div>
             
             <div className="mt-4 text-white/70 text-xs">

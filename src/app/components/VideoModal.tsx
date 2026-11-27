@@ -12,9 +12,9 @@ export const VideoModal: React.FC<VideoModalProps> = ({ isOpen, onClose }) => {
   const { language, t } = useLanguage();
   const closeLabel = t('privacyClose');
   const modalLabel =
-    language === 'cs' ? 'Video AUTENTITADance' :
-    language === 'en' ? 'AUTENTITADance video' :
-    'Відео AUTENTITADance';
+    language === 'cs' ? 'Video AutentitaDance' :
+    language === 'en' ? 'AutentitaDance video' :
+    'Відео AutentitaDance';
 
   useEffect(() => {
     if (!isOpen) return;
@@ -62,7 +62,7 @@ export const VideoModal: React.FC<VideoModalProps> = ({ isOpen, onClose }) => {
               <iframe
                 className="w-full h-full"
                 src="https://kinescope.io/9pvQeAGVnd7gwWzwv16bys"
-                title="AUTENTITADance Demo Video"
+                title="AutentitaDance Demo Video"
                 frameBorder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen

@@ -119,7 +119,7 @@ export const MobileMenu: React.FC = () => {
                     transition={{ delay: 0.1 }}
                   >
                     <span className="bg-gradient-to-r from-[#7C3AED] to-[#5B21B6] bg-clip-text text-transparent">
-                      AUTENTITADance
+                      AutentitaDance
                     </span>
                   </motion.h2>
                   <motion.p
@@ -167,7 +167,7 @@ export const MobileMenu: React.FC = () => {
                   transition={{ delay: 0.5 }}
                 >
                   <p className="text-xs sm:text-sm text-gray-500 text-center">
-                    © 2026 AUTENTITADance Prague
+                    © 2026 AutentitaDance Prague
                   </p>
                 </motion.div>
               </div>
