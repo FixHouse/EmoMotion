@@ -5,12 +5,13 @@
 [functions]
   directory = "netlify/functions"
 
-# SITE SWITCHED OFF: every address shows public/maintenance.html instead of
-# the site. To switch the site back on, delete this [[redirects]] block.
+# SITE SWITCHED OFF: every address answers "404 Not Found" with an empty body
+# (public/offline.html is an empty file on purpose), so nothing is shown.
+# To switch the site back on, delete this [[redirects]] block.
 [[redirects]]
   from = "/*"
-  to = "/maintenance.html"
-  status = 200
+  to = "/offline.html"
+  status = 404
   force = true
 
 [[redirects]]
