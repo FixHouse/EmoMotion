@@ -5,6 +5,14 @@
 [functions]
   directory = "netlify/functions"
 
+# SITE SWITCHED OFF: every address shows public/maintenance.html instead of
+# the site. To switch the site back on, delete this [[redirects]] block.
+[[redirects]]
+  from = "/*"
+  to = "/maintenance.html"
+  status = 200
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/index.html"
