@@ -717,7 +717,7 @@ export const FinalCTA: React.FC<{
             </a>
 
             <a
-              href="https://instagram.com/emomotion_dance_praha"
+              href="https://instagram.com/autentita_dance_praha"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-start gap-4 p-4 rounded-xl hover:bg-gradient-to-r hover:from-[#FAF7FF] hover:to-[#E0F2FE] transition-all mb-4 group"
@@ -727,7 +727,7 @@ export const FinalCTA: React.FC<{
               </div>
               <div>
                 <div className="font-bold text-base text-gray-800">Instagram</div>
-                <div className="text-sm text-gray-600">@emomotion_dance_praha</div>
+                <div className="text-sm text-gray-600">@autentita_dance_praha</div>
               </div>
             </a>
 
